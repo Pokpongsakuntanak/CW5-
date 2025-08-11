@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครเรียนต่อระดับปริญญาตรี</title>
+</head>
+<body>
+    <h1>ข้อมูลส่วนตัว</h1><br>
+    <form>
+        <label for="sexual"></label>
+        <select name="sexual" id="sexual">
+            <option value="นาย">นาย</option>
+            <option value="นางสาว">นางสาว</option>
+            <option value="นาง">นาง</option>
+        </select>
+        ชื่อ:<input type="text">
+        นามสกุล:<input type="text"><br>
+        เลขประจำตัวประชาชน:<input type="text" maxlength="13">
+        วันเดือนปีเกิด:<input type="date">
+        อายุ(ปี):<input type="number">
+        <input type="radio">ชาย
+        <input type="radio">หญิง
+        <input type="radio">ไม่ระบุ<br>
+        สัญชาติ:<input type="text">
+        เชื้อชาติ:<input type="text"><br>
+        ศาสนา:<input type="text"><br>
+        เบอร์โทรศัพท์:<input type="tel"><br>
+        อิเมล:<input type="email"><br><br>
+        ที่อยู่:<textarea></textarea>
+    <h1>ข้อมูลการสมัครเรียน</h1>
+    วุฒที่จบมา:<select>
+            <option>ม.6</option>
+            <option>ปวช.</option>
+            <option>ปวส.</option>
+    </select>
+    ชื่อสถานที่จบ:<input type="text">
+    ปีที่จบ:<input type="number">
+    GPA:<input type="number" step="0.01">
+    <select name="sexual" id="sexual">
+            <option>IT</option>
+            <option>ITI</option>
+            <option>INE</option>
+            <option>INET</option>
+    </select>
+    เหตุผลที่เลือกสาขานี้:<textarea></textarea>
+    <h1>ประวัติการศึกษา</h1>
+    <table><tr>
+        <th>ระดับการศึกษา</th>
+        <th>สถานศึกษา</th>
+        <th>จังหวัด</th>
+        <th>ปีที่เข้า</th>
+        <th>ปีที่จบ</th>
+        <th>วุฒที่ได้รับ</th>
+        <th>GPA</th>    
+    </tr>
+    <tr>
+        <td>ประถมศึกษา</td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+    </tr>
+    <tr>
+        <td>มัธยมต้น</td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+    </tr>
+    <tr>
+        <td>มัธยมปลาย/ปวช./ปวส.</td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+        <td><input type="text"></td>
+    </tr>
+    </table>
+    <h1>เอกสารแนบ</h1>
+    แนบไฟล์สำเนาบัตรประชาชน<input type="file"><br>
+    แบบไฟล์วุฒิการศึกษา<input type="file"><br>
+    <input type="checkbox">ยอมรับเงื่อนไข<br>
+    <input type="submit">
+    <input type="reset">
+
+    </form>
+
+
+    
+    
+
+</body>
+</html>
